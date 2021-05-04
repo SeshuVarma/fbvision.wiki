@@ -62,6 +62,8 @@ Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.apps
 
 <img width="763" alt="Image (70)" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/3.png">
 
+Login with facebook
+
 ### 2.2 Choose an Image from Facebook
 
     2.2.1 Click on "Choose from Facebook" and then the user can log in to their Facebook account
