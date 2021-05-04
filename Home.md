@@ -77,20 +77,17 @@ Click on continue with facebook
 
 <img width="800" alt="Image - 2020-12-03T011017 140" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/7.jpeg">
 
-    
+    2.2.4 Google images link
 
 <img width="800" alt="Image - 2020-12-03T011021 363" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/8.jpeg">
 
-    2.2.5 User can select any photo for processing the labels 
-
-<img width="800" alt="Image - 2020-12-03T003520 141" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/9.jpeg">
-
-    2.2.6 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
+    2.2.5 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
     Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 
     75% will be sent to Google Datastore along with ImageID and ImageUrl.
 
-<img width="800" alt="Image - 2020-12-03T004246 700" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/10.jpeg">
+<img width="800" alt="Image - 2020-12-03T003520 141" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/9.jpeg">
 
+<img width="800" alt="Image - 2020-12-03T004246 700" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/10.jpeg">
 
 
 ## **3. GAE issues and GAE Datastore:**
