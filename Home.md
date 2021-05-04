@@ -1,11 +1,13 @@
 Welcome to the Project1002 wiki!
 
-## Introduction: 
-In this project, we created an app called **"HashTag Generator"** that generates a Hashtag for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app suggests '#' tags for the images. Also, this app provides a feature to share the images along with provided Hashtags on Facebook
+## Introduction
 
-HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com)
+In this project, we created an appication called **"Similar Image Generator"** that generates a similar image for the given picture. This can be achieved by either selecting the picture from a local machine or retrieve an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app provides similar images realted to the labels.
 
-## Table of contents:
+Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.appspot.com/)
+
+## Table of contents
+
 1. Description
 2. Demonstration of Application working
 3. GAE issues and GAE Datastore
@@ -16,19 +18,19 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
 
 ## **1. Description:**
 
-### 1.1 Code repository:
+### 1.1 Code repository
+
 [Github Code Repository:](https://github.com/Kavithad04/Project1002)
 
-### 1.2 Project Proposal:
-[Project Proposal](https://github.com/rojabalakrishnan/SocialNetworkAppOnFacebook/wiki/Project-1-Proposal)
+### 1.2 Project Proposal
 
-### 1.3 GitHub Commit History:
+[Project Proposal](https://github.com/prcsueb/Project1/wiki/MockUp-UI)
 
-<img width="822" alt="Image (93)" src="https://user-images.githubusercontent.com/71798208/100970473-daee3280-34e9-11eb-834e-7d30ccd86018.png">
+### 1.3 GitHub Commit History
 
+<img width="822" alt="Image (93)" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/1.jpeg">
 
-<img width="863" alt="Image (94)" src="https://user-images.githubusercontent.com/71798208/100970485-de81b980-34e9-11eb-93b6-4b8496e46098.png">
-
+<img width="863" alt="Image (94)" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/2.jpeg">
 
 ### 1.4 Java Class:-
 
@@ -52,28 +54,23 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
     1.5.2 Labels.JSP - share an image to Facebook account -
         1) Display the response from the servlet containing the image and the corresponding labels 
         from CloudVision.
-        2) Provide an option to share the image along with the labels converted as hashtags to Facebook.
+        2) Using the label get the similar images.
 
-##  **2. Demonstration of Application working:**
+## **2. Demonstration of Application working:**
 
-### 2.1 Home Page of the Application:
+### 2.1 Home Page of the Application
 
-<img width="763" alt="Image (70)" src="https://user-images.githubusercontent.com/71798208/100691952-ac802400-333e-11eb-85d3-899bd575faf7.png">
+<img width="763" alt="Image (70)" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/3.png">
 
-### 2.2 Choose an Image from Facebook:
+### 2.2 Choose an Image from Facebook
 
     2.2.1 Click on "Choose from Facebook" and then the user can log in to their Facebook account
 
-<img width="800" alt="Image - 2020-12-03T002448 983" src="https://user-images.githubusercontent.com/71798208/100983429-290d3100-34fe-11eb-9c02-c1cf28fb5ee3.png">
-
-
-
+<img width="800" alt="Image - 2020-12-03T002448 983" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/4.jpeg">
 
     2.2.2 After log in to Facebook, User can see their name "Continue as 'Your Username'" 
 
-<img width="800" alt="Image - 2020-12-03T002518 488" src="https://user-images.githubusercontent.com/71798208/100983440-2d394e80-34fe-11eb-9a33-0c466e09108c.png">
-   
-    
+<img width="800" alt="Image - 2020-12-03T002518 488" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/5.jpeg">
 
     2.2.3 Click on the "Continue as 'Your Username'" button, it will redirect to the next page. In that page, 
     user can see all the images what they are having in their account. Also, the user can choose an image to 
@@ -81,94 +78,23 @@ HashTag Generator: [Application URL](https://eco-cyclist-293107.uc.r.appspot.com
     to the user's timeline. The same will be displayed on the "Hashtag generator" Application when I click 
     "countinue as 'user name'"
 
-<img width="800" alt="Image - 2020-12-03T011012 150" src="https://user-images.githubusercontent.com/71798208/100988268-65439000-3504-11eb-98aa-9c368b538885.png">
+<img width="800" alt="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/6.jpeg">
 
-<img width="800" alt="Image - 2020-12-03T011017 140" src="https://user-images.githubusercontent.com/71798208/100988279-68d71700-3504-11eb-994b-14979b9cb81e.png">
+<img width="800" alt="Image - 2020-12-03T011017 140" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/7.jpeg">
 
     2.2.4 Newly added photo is showing on the Application
 
-<img width="800" alt="Image - 2020-12-03T011021 363" src="https://user-images.githubusercontent.com/71798208/100988291-6a084400-3504-11eb-93e3-b807aac323e1.png">
+<img width="800" alt="Image - 2020-12-03T011021 363" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/8.jpeg">
 
     2.2.5 User can select any photo for processing the labels 
 
-<img width="800" alt="Image - 2020-12-03T003520 141" src="https://user-images.githubusercontent.com/71798208/100984410-8fdf1a00-34ff-11eb-9f3a-a54adc252880.png">
+<img width="800" alt="Image - 2020-12-03T003520 141" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/9.jpeg">
 
     2.2.6 After choosing the image when the user clicks the "Generate" button, the image will be sent to 
     Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 
     75% will be sent to Google Datastore along with ImageID and ImageUrl.
 
-<img width="800" alt="Image - 2020-12-03T004246 700" src="https://user-images.githubusercontent.com/71798208/100985182-83a78c80-3500-11eb-9de5-c1f90ef7cb9a.png">
-
-
-<img width="800" alt="Image - 2020-12-03T004251 940" src="https://user-images.githubusercontent.com/71798208/100985193-8904d700-3500-11eb-8462-664f3c1e413d.png">
-
-
-    2.2.7 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
-    Share the image on Facebook with the generated hashtags by clicking "Share on Facebook" and the same image can 
-    be seen on User's Timeline
-
-<img width="800" alt="Image - 2020-12-03T010109 592" src="https://user-images.githubusercontent.com/71798208/100987192-0b8e9600-3503-11eb-9e9c-2d0824a55e54.png">
-
-    2.2.8 By clicking on "Share on Facebook" user can post this image on their timeline
-
-<img width="800" alt="Image - 2020-12-03T004653 242" src="https://user-images.githubusercontent.com/71798208/100985700-1ea06680-3501-11eb-9869-b6296026c4c5.png">
-
-    2.2.9 User can see the message once the post has been successful 
-
-
-<img width="800" alt="Image - 2020-12-03T005253 453" src="https://user-images.githubusercontent.com/71798208/100986360-f107ed00-3501-11eb-8dd2-fd55c382b90f.png">
-
-    2.2.10 Image has been posted on the Timeline
-
-<img width="800" alt="Image - 2020-12-03T004625 241" src="https://user-images.githubusercontent.com/71798208/100985645-1516fe80-3501-11eb-8bb1-ff27ac4f49b9.png">
-
-<img width="800" alt="Image - 2020-12-03T004646 239" src="https://user-images.githubusercontent.com/71798208/100985676-1b0cdf80-3501-11eb-8bf3-ea62f5fb6b13.png">
-
-    2.2.11 Another example of sending the Facebook images done by another teammate, starting from choosing an image from the application and 
-    sharing the image on Facebook
-
-<img width="800" alt="Image - 2020-12-03T101855 530" src="https://user-images.githubusercontent.com/71798208/101071068-f5a7c200-3550-11eb-8b35-923184ce8f4d.png">
-<img width="800" alt="Image - 2020-12-03T101932 785" src="https://user-images.githubusercontent.com/71798208/101071159-1243fa00-3551-11eb-9723-64a76e14daaf.png">
-<img width="800" alt="Image - 2020-12-03T101957 026" src="https://user-images.githubusercontent.com/71798208/101071185-1a039e80-3551-11eb-8770-5ba144e994ee.png">
-<img width="474" alt="Image - 2020-12-03T102013 915" src="https://user-images.githubusercontent.com/71798208/101071224-2687f700-3551-11eb-834b-f3c9e9b32bd2.png">
-<img width="800" alt="Image - 2020-12-03T102027 510" src="https://user-images.githubusercontent.com/71798208/101071247-2e479b80-3551-11eb-9aeb-1e54b2168f25.png">
-<img width="800" alt="Image - 2020-12-03T102027 510" src="https://user-images.githubusercontent.com/71798208/101071695-cc3b6600-3551-11eb-92f9-80e3cf3dca83.png">
-
-
-### 2.3 Upload an Image from Desktop:
-
-    2.3.1 Here, Users can choose either from Desktop or from Facebook. In this example, I chose an image 
-    "kids-Hoola-hooping" from desktop
-
-
-<img width="500" alt="Image - 2020-12-02T231326 619" src="https://user-images.githubusercontent.com/71798208/100976213-0ece5580-34f4-11eb-912c-a33aff5cfbb2.png">
-
-    2.3.2 Google Cloud vision API process the image and generates labels, and labels that have got more than 
-    75% will be sent to Google Datastore with a prefix '#' along with image_id and image_url
-
-<img width="777" alt="Image - 2020-12-02T221710 209" src="https://user-images.githubusercontent.com/71798208/100972300-6d440580-34ed-11eb-893f-fba98405becd.png">
-
-
-<img width="821" alt="Image - 2020-12-02T221705 107" src="https://user-images.githubusercontent.com/71798208/100972305-6f0dc900-34ed-11eb-887f-dd18a99356f7.png">
-
-    2.3.3 Retrieve the same information from the datastore and display it on the browser. Here, the user can 
-    Share the image on Facebook with the generated hashtags by clicking "Share on Facebook" 
-
-<img width="700" alt="Image - 2020-12-02T221715 960" src="https://user-images.githubusercontent.com/71798208/100972296-6c12d880-34ed-11eb-90da-ee5d675b3726.png">
-
-    2.3.4 User can post the image by clicking the "Post on Facebook"
-
-
-
-<img width="700" alt="Image - 2020-12-02T231320 303" src="https://user-images.githubusercontent.com/71798208/100976209-0d9d2880-34f4-11eb-9149-0fe5f98a3d4d.png">
-
-
-
-    2.3.5 Posted Image on Timeline
-
-
-
-<img width="709" alt="Image - 2020-12-02T221727 059" src="https://user-images.githubusercontent.com/71798208/100972288-69b07e80-34ed-11eb-8a03-af087d5d37cc.png">
+<img width="800" alt="Image - 2020-12-03T004246 700" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/10.jpeg">
 
 
 
