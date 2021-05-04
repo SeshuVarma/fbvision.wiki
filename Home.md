@@ -66,7 +66,7 @@ Click on continue with facebook
 
 ### 2.2 Choose an Image from Facebook
 
-    2.2.1 User will see all of his/her facebook images.
+    2.2.1 User will see all of his/her facebook images listed.
 <img width="800" alt="Image - 2020-12-03T002448 983" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/4.jpeg">
 
     2.2.3 Click on any of the image.
