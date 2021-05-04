@@ -150,7 +150,7 @@ Java Doc: [Click here ](http://csweb01.csueastbay.edu/~mj1710/doc/Upload.html)
 [Images sent to Google Cloud Vision API](https://github.com/Kavithad04/Project1002/issues/7)
 
 ## **6. Youtube:**
-[Youtube demonstration](https://www.youtube.com/watch?v=czw6c6dd068)
+[Youtube demonstration](https://youtu.be/PLolYH1YXQM)
 
 ## 7. Analytics Report
 [Report](https://drive.google.com/file/d/1oIfFwprbGrSYXfWt4-Zns51xgfNxg-fE/view?usp=sharing)
