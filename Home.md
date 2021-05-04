@@ -145,7 +145,7 @@ We have created three Entity just for our verification and the one we used for o
 
 ## **4. JAVA code Documentation:**
 
-Java Doc: [Click here ](http://csweb01.csueastbay.edu/~sk9653/fb_project/)
+Java Doc: [Click here ](http://csweb01.csueastbay.edu/~mj1710/doc/Upload.html)
 
 ## **5. Code:**
 
