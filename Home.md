@@ -205,17 +205,17 @@ We have created three Entity just for our verification and the one we used for o
 
     3.3.1 "User_Images" Entity
 
-(https://github.com/SeshuVarma/fbvision/blob/main/Docs/User_Images.PNG)
+![https://github.com/SeshuVarma/fbvision/blob/main/Docs/GAE_AppEngine.PNG](User_Images)
 
 ### 3.4 Entity and the properties
 
-(https://github.com/SeshuVarma/fbvision/blob/main/Docs/Entities%20and%20properties.PNG)
+![https://github.com/SeshuVarma/fbvision/blob/main/Docs/Entities%20and%20properties.PNG](Entity and the properties)
 
 ### 3.3 Google App Engine:
 
 **Dashboard:** 
 
-(https://github.com/SeshuVarma/fbvision/blob/main/Docs/GAE_AppEngine.PNG)
+![https://github.com/SeshuVarma/fbvision/blob/main/Docs/GAE_AppEngine.PNG](Google App Engine)
 
 ## **4. JAVA code Documentation:**
 
