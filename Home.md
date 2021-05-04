@@ -149,7 +149,7 @@ Java Doc: [Click here ](http://csweb01.csueastbay.edu/~mj1710/doc/Upload.html)
 
 ## **5. Code:**
 
-[Github Code repository path:](https://github.com/Kavithad04/Project1002)
+[Github Code repository path:](https://github.com/SeshuVarma/fbvision)
 
 [Images sent to Google Cloud Vision API](https://github.com/Kavithad04/Project1002/issues/7)
 
