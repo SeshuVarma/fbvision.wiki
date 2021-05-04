@@ -8,7 +8,7 @@ Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.apps
 
 ## Table of contents
 
-1. Description
+[1. Description](http://csweb01.csueastbay.edu/~mj1710/doc/Upload.htm)
 2. Demonstration of Application working
 3. GAE issues and GAE Datastore
 4. JAVA code Documentation
