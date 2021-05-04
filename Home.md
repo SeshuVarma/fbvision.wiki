@@ -20,7 +20,7 @@ Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.apps
 
 ### 1.1 Code repository
 
-[Github Code Repository:](https://github.com/Kavithad04/Project1002)
+[Github Code Repository:](https://github.com/SeshuVarma/fbvision)
 
 ### 1.2 Project Proposal
 
