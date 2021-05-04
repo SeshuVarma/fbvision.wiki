@@ -135,14 +135,9 @@ We have created three Entity just for our verification and the one we used for o
 
 Java Doc: [Click here ](http://csweb01.csueastbay.edu/~mj1710/doc/Upload.html)
 
-## **5. Code:**
 
-[Github Code repository path:](https://github.com/SeshuVarma/fbvision)
-
-
-
-## **6. Youtube:**
+## **5. Youtube:**
 [Youtube demonstration](https://youtu.be/PLolYH1YXQM)
 
-## 7. Analytics Report
+## 6. Analytics Report
 [Report](https://drive.google.com/file/d/1KhPL6Y9_YBS22V4sMWe9FFOfhQk2Q4ln/view?usp=sharing)
