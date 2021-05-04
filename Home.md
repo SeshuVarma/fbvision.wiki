@@ -149,4 +149,4 @@ Java Doc: [Click here ](http://csweb01.csueastbay.edu/~mj1710/doc/Upload.html)
 [Youtube demonstration](https://youtu.be/PLolYH1YXQM)
 
 ## 7. Analytics Report
-[Report](https://github.com/SeshuVarma/fbvision/blob/main/Docs/Project%201%20Analytics%20Report.pdf)
+[Report](https://drive.google.com/file/d/1KhPL6Y9_YBS22V4sMWe9FFOfhQk2Q4ln/view?usp=sharing)
