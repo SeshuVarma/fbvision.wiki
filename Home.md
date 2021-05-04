@@ -4,7 +4,7 @@ Welcome to the fbVision wiki!
 
 In this project, we created an application called **"URL Generator"** that generates a similar URL for the given picture. This can be achieved by retrieving an image from the Facebook account of the user using "GraphAPI Tool" and the selected picture will send to Google cloud vision API, Based on the object, facial expressions, text detected in the image by API, it will generate labels. Using those labels this app provides similar images related to the labels.
 
-Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.appspot.com/)
+Similar Image Generator: [Application URL](https://facebookex3-310605.appspot.com/)
 
 ## Table of contents
 
