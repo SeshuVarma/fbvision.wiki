@@ -62,29 +62,22 @@ Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.apps
 
 <img width="763" alt="Image (70)" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/3.png">
 
-Login with facebook
+Click on continue with facebook
 
 ### 2.2 Choose an Image from Facebook
 
-    2.2.1 Click on "Choose from Facebook" and then the user can log in to their Facebook account
-
+    2.2.1 User will see all of his/her facebook images.
 <img width="800" alt="Image - 2020-12-03T002448 983" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/4.jpeg">
 
-    2.2.2 After log in to Facebook, User can see their name "Continue as 'Your Username'" 
-
-<img width="800" alt="Image - 2020-12-03T002518 488" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/5.jpeg">
-
-    2.2.3 Click on the "Continue as 'Your Username'" button, it will redirect to the next page. In that page, 
-    user can see all the images what they are having in their account. Also, the user can choose an image to 
-    generate hashtags by clicking on the image. Also, the user currently has 3 images, another image can be added 
-    to the user's timeline. The same will be displayed on the "Hashtag generator" Application when I click 
-    "countinue as 'user name'"
+    2.2.3 Click on any of the image.
 
 <img width="800" alt="Image - 2020-12-03T002518 488" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/6.jpeg">
 
+    2.2.4 Click on get link to get google images link of labels
+
 <img width="800" alt="Image - 2020-12-03T011017 140" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/7.jpeg">
 
-    2.2.4 Newly added photo is showing on the Application
+    
 
 <img width="800" alt="Image - 2020-12-03T011021 363" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/8.jpeg">
 
