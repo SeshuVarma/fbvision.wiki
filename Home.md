@@ -42,7 +42,7 @@ Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.apps
         1) Invokes Cloud vision API and fetch the labels for the images uploaded to blobstore from Desktop.
         2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
 
-    1.4.2 getImages.Java - This servlet is used to create google images search link using label:
+    1.4.3 getImages.Java - This servlet is used to create google images search link using label:
         1) All the labels are retrieved  first and then concatenated.
         2) Then google search link is created and shown as final output.
 
