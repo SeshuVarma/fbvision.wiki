@@ -78,7 +78,7 @@ Similar Image Generator: [Application URL](https://alert-autumn-309403.df.r.apps
     to the user's timeline. The same will be displayed on the "Hashtag generator" Application when I click 
     "countinue as 'user name'"
 
-<img width="800" alt="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/6.jpeg">
+<img width="800" alt="Image - 2020-12-03T002518 488" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/6.jpeg">
 
 <img width="800" alt="Image - 2020-12-03T011017 140" src="https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/7.jpeg">
 
